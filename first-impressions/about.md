@@ -2,7 +2,7 @@
 
 ## Background
 
-I study Graphic Design at VŠKK in Prague. [Jedna až dvě věty: jak ses k designu dostala. Co tě k němu přivedlo?]
+I study Graphic Design at VŠKK in Prague, and I am in my third year. Next to school, I already work on real projects for real clients. So I learn from two sides: from my teachers, and from the people who use what I make.
 
 ## What I do
 
@@ -12,7 +12,7 @@ The second is video. I run the Instagram accounts of Akademie ČT24 and Kariéra
 
 ## What I'm working toward
 
-[Co chceš dělat dál? Víc značek, víc videa, nebo obojí? S jakými klienty nebo týmy chceš pracovat?]
+I want to keep doing both things I enjoy: building brands and telling stories in video. My goal is to work on projects where the logo, the posts and the videos all grow from one idea, and where I can follow that idea from the first sketch to the final result. I would like to work with a studio or a team that gives me space to try both.
 
 ## A short story
 
@@ -22,7 +22,7 @@ In October, I made the letter K out of gingerbread for a school project. The dou
 
 - **Email me:** [katerina.fikarova@icloud.com](mailto:katerina.fikarova@icloud.com)
 - **Website:** [katerinafikarova.github.io](https://katerinafikarova.github.io)
-- **LinkedIn:** [Kateřina Fikarová](https://www.linkedin.com/in/kateřina-fikarová-390323252/)]
+- **LinkedIn:** [Kateřina Fikarová](https://www.linkedin.com/in/kateřina-fikarová-390323252/)
 - **Instagram:** [@fikarovakaterina](https://www.instagram.com/fikarovakaterina/)
 
 [Back to my handshake](index.md)
